@@ -1,0 +1,273 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="JL Barber's in Faro. Premium cuts, beard grooming, and classic service. Book on WhatsApp.">
+<title>JL Barber's</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Work+Sans:wght@300;400;600&display=swap");
+
+:root {
+    --bg: #0e0c0a;
+    --bg-2: #14110f;
+    --text: #f5efe9;
+    --muted: #c8bdb1;
+    --accent: #d4af37;
+    --accent-2: #25d366;
+    --card: #191512;
+    --line: #2a231f;
+    --shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Work Sans", Arial, sans-serif;
+    background: radial-gradient(1200px 600px at 20% -10%, #1d1814 0, #0e0c0a 60%);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 96px 20px 72px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.6), rgba(14, 12, 10, 0.95)),
+        url("hero.webp") center/cover no-repeat;
+    border-bottom: 1px solid var(--line);
+}
+
+h1 {
+    margin: 0;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(34px, 5vw, 64px);
+    letter-spacing: 1px;
+}
+
+.tagline {
+    color: var(--muted);
+    margin: 12px 0 24px;
+    font-size: 16px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+
+.container {
+    width: min(1100px, 92vw);
+    margin: 0 auto;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.section {
+    padding: 64px 0;
+}
+
+.eyebrow {
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.24em;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.section h2 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(26px, 3vw, 36px);
+    margin: 0 0 20px;
+}
+
+.section p {
+    color: var(--muted);
+    margin: 0;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+.card h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.price {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 26px;
+    background: var(--accent-2);
+    color: #0b140f;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    box-shadow: 0 12px 24px rgba(37, 211, 102, 0.25);
+}
+
+.btn.secondary {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--line);
+    box-shadow: none;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+}
+
+.split {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 32px;
+    align-items: center;
+}
+
+.info-list {
+    display: grid;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.info-item {
+    padding: 16px;
+    background: var(--bg-2);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 28px 20px;
+    background: #0b0a09;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 14px;
+}
+
+@media (max-width: 640px) {
+    header {
+        padding: 72px 16px 56px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <p class="eyebrow">Faro, Algarve</p>
+        <h1>JL Barber's</h1>
+        <p class="tagline">Fresh Cuts • Clean Style • Classic Service</p>
+        <div class="hero-actions">
+            <a class="btn" href="https://wa.me/351925831336">Book on WhatsApp</a>
+            <a class="btn secondary" href="#services">View Services</a>
+        </div>
+    </div>
+</header>
+
+<section id="services" class="section">
+    <div class="container">
+        <p class="eyebrow">Services</p>
+        <h2>Signature Grooming</h2>
+        <p>Precision cuts and clean lines with a relaxed, classic experience.</p>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Haircut</h3>
+                <p>Wash, cut, and style tailored to your hair type.</p>
+                <div class="price">15€</div>
+            </div>
+            <div class="card">
+                <h3>Beard Trim</h3>
+                <p>Shape, line up, and finish with hot towel care.</p>
+                <div class="price">10€</div>
+            </div>
+            <div class="card">
+                <h3>Hair + Beard</h3>
+                <p>The full refresh for a sharp, balanced look.</p>
+                <div class="price">20€</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container split">
+        <div>
+            <p class="eyebrow">Our Work</p>
+            <h2>Modern, Clean, Timeless</h2>
+            <p>We focus on detail, symmetry, and a finish that lasts beyond the chair.</p>
+            <div class="info-list">
+                <div class="info-item">Walk-ins welcome when available.</div>
+                <div class="info-item">Appointments recommended for peak hours.</div>
+                <div class="info-item">English and Portuguese service.</div>
+            </div>
+        </div>
+        <div class="gallery-grid">
+            <img src="cut.png" alt="Fresh fade haircut" loading="lazy">
+            <img src="logo.png" alt="JL Barber's logo" loading="lazy">
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container split">
+        <div>
+            <p class="eyebrow">Location</p>
+            <h2>Find Us in Faro</h2>
+            <p>Easy access in the heart of the Algarve, close to downtown.</p>
+        </div>
+        <div class="card">
+            <h3>JL Barber's</h3>
+            <p>Faro, Algarve</p>
+            <p>Open Tue–Sat, 10:00–19:00</p>
+            <a class="btn" href="https://wa.me/351925831336">Book an Appointment</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© JL Barber's</p>
+</footer>
+
+</body>
+</html>
